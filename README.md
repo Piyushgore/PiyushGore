@@ -1,43 +1,91 @@
-# Hi, I'm Piyush 👋
+# Programming
 
-🎓 Student | Aspiring Software Developer  
-💻 Currently building strong foundations in C, C++, and Java  
+> **"I don't measure progress by how much code I write. I measure it by how much I understand."**
 
----
+Hi, I'm **Piyush Gore**.
 
-## 🚀 What I'm Doing Right Now
-- Learning core programming concepts deeply  
-- Practicing daily to improve logic and problem-solving  
-- Writing clean and structured code  
+This repository contains my programming practice, problem solving, and learning journey.
+
+I use it to strengthen my fundamentals, improve my logical thinking, and keep track of how my understanding grows over time.
 
 ---
 
-## 🛠️ Tech Stack
-- Languages: C, C++, Java  
-- Tools: Git, GitHub  
+## Languages & Technologies
+
+### Programming Languages
+
+- C
+- C++
+- Java
+- JavaScript *(Currently Learning)*
+
+### Backend & Databases
+
+- Spring Boot
+- MySQL
+- MongoDB (NoSQL)
+
+### Tools
+
+- Git
+- GitHub
+- Visual Studio Code
+- Postman *(API Testing)*
 
 ---
 
-## 📌 Featured Repository
-🔗 C-Cpp-Java  
-My structured learning repository where I document my journey of mastering programming fundamentals.
+## Repository Structure
+
+### 📖 Practice
+
+Programs written while learning new concepts.
+
+The goal isn't just to finish a topic, but to understand it by writing code, experimenting with different ideas, and improving my logic.
 
 ---
 
-## 📈 GitHub Activity
-- Consistent daily commits  
-- Focused on concept clarity over shortcuts  
+### 🧩 Competitive
+
+Problems that I solve independently to improve my problem-solving and algorithmic thinking.
 
 ---
 
-## 🎯 Goal
-To become a developer who understands systems deeply and writes efficient, clean code.
+### 🔄 Incremental Approach
+
+One thing you'll notice is that I don't always modify old programs after finding mistakes.
+
+Instead, I usually keep the original implementation, analyze what went wrong, and write a better version in a new file.
+
+I prefer seeing my own progression rather than hiding it.
 
 ---
 
-## 🤝 Let's Connect
-- LinkedIn: (www.linkedin.com/in/gorepiyush)
+## How I Learn
+
+Whenever possible, I try to:
+
+- Understand concepts instead of memorizing them.
+- Solve problems before looking at solutions.
+- Try multiple approaches whenever possible.
+- Analyze mistakes instead of deleting them.
+- Write code consistently.
 
 ---
 
-⭐ Building step by step, every single day.
+## Current Focus
+
+- JavaScript
+- Non-Linear Data Structures
+- Strengthening problem-solving skills
+- Building stronger programming fundamentals
+
+---
+
+## Connect
+
+**LinkedIn:**  
+www.linkedin.com/in/gorepiyush
+
+---
+
+> *This repository will continue to grow as I learn new concepts and solve new problems.*
